@@ -64,8 +64,8 @@ html {
 .hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    height: calc(100vh - 82px);
     min-height: 550px;
+    height: 650px;
     overflow: hidden;
     margin-bottom: 20px;
 }
@@ -1087,6 +1087,7 @@ html {
     }
 
     .hero-content {
+        min-height: 400px;
         padding: 55px 25px;
     }
 
@@ -1099,8 +1100,25 @@ html {
     }
 
     .hero-image {
-        height: 420px;
-        min-height: 0;
+        width: 100%;
+        height: 350px;
+        min-height: 350px;
+        position: relative;
+    }
+
+    .profile-photo {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .profile-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 35%;
+        transform: none;
     }
 
     .availability {
